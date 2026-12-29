@@ -136,24 +136,5 @@ Not included:
 
 These omissions are intentional because the concept does not represent a verified operating salon.
 
-## 10. Next iteration
 
-1. Confirm the real business profile, service menu and prices.
-2. Connect the enquiry form to a secure service and test delivery.
-3. Add live availability and a proper appointment confirmation flow.
-4. Add stylist selection if the salon has multiple stylists.
-5. Add real photography and verified customer testimonials with permission.
-6. Test the design with representative users and refine the form based on completion rates.
 
-## 11. Success measures
-
-A future live version could be evaluated using:
-
-- Homepage-to-service-page click-through rate.
-- Service-page-to-enquiry click-through rate.
-- Enquiry form completion rate and abandonment rate.
-- Percentage of enquiries that become confirmed appointments.
-- Mobile form completion rate.
-- Number of enquiries requiring follow-up because key information was missing.
-
-The design is successful when visitors can understand the salon’s offer, make an informed service choice and submit a clear appointment request with minimal effort.
