@@ -2,7 +2,8 @@
 
 A responsive, conversion-focused website concept for a salon / beauty studio in Durban, South Africa.
 
-Prototype link [https://canva.link/dfkp7i7e5qxkxq5]
+Prototype link(Mobile) [https://canva.link/8hkktavhputckvi ]
+Prototype link(desktop) [https://canva.link/dfkp7i7e5qxkxq5]
 
 ## Interactive behaviour
 
