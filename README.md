@@ -2,6 +2,8 @@
 
 A responsive, conversion-focused website concept for a salon / beauty studio in Durban, South Africa.
 
+Prototype link [https://canva.link/dfkp7i7e5qxkxq5]
+
 ## Project deliverables
 
 - `index.html` — homepage with a clear value proposition, featured services and primary booking calls to action.
@@ -11,25 +13,10 @@ A responsive, conversion-focused website concept for a salon / beauty studio in 
 - `script.js` — mobile navigation, service preselection, date validation and front-end form feedback.
 - `figma-ready/` — six editable SVG screen mockups (desktop and mobile for each page) plus design tokens.
 - `docs/design-rationale.md` — UX flow, usability decisions and conversion rationale.
-- `docs/figma-import-guide.md` — instructions for importing the mockups into Figma.
-- `docs/portfolio-case-study.pdf` — formatted portfolio presentation.
 
-## Run locally
 
-No build tools or dependencies are required.
 
-1. Download and unzip the project.
-2. Open `index.html` in a modern browser.
-3. Use the navigation to explore Home, Services and Contact.
-4. On the Contact page, submit the form to see client-side validation and the demo success state.
 
-For a local development server, run this from the project folder:
-
-```bash
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000`.
 
 ## Interactive behaviour
 
@@ -60,14 +47,14 @@ The Future Interns brief specifies a public GitHub repository using the `FUTURE_
 - Reduced-motion preference is respected.
 - Layout adapts for desktop, tablet and mobile breakpoints.
 
-## Asset credits
 
-The main salon photograph is an AI-generated visual created for this portfolio concept. It is stored locally at `assets/salon-hero.jpg`.
 
 ## Design previews
 
-Preview images are in `docs/previews/`. The editable SVG source files are in `figma-ready/`.
+01-homepage- [ <img width="1366" height="3173" alt="Book Your Glow – interactive prototype" src="https://github.com/user-attachments/assets/da8b798f-ac21-46f0-82b9-5ea1a8dbfb55" /> ]
+02-services-desktop [ <img width="1000" height="764" alt="02-services-desktop" src="https://github.com/user-attachments/assets/98385d0e-6ab4-4974-a829-e05273bd8f4c" /> ]
+03-contact-desktop [ <img width="1000" height="764" alt="03-contact-desktop" src="https://github.com/user-attachments/assets/34093506-bff9-4518-b1c2-1ea831b85c7f" /> ]
 
-- `01-homepage-desktop.png` / `04-homepage-mobile.png`
-- `02-services-desktop.png` / `05-services-mobile.png`
-- `03-contact-desktop.png` / `06-contact-mobile.png`
+
+
+
