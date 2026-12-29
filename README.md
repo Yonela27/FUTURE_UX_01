@@ -51,9 +51,10 @@ The Future Interns brief specifies a public GitHub repository using the `FUTURE_
 
 ## Design previews
 
-01-homepage- [ <img width="1366" height="3173" alt="Book Your Glow – interactive prototype" src="https://github.com/user-attachments/assets/da8b798f-ac21-46f0-82b9-5ea1a8dbfb55" /> ]
-02-services-desktop [ <img width="1000" height="764" alt="02-services-desktop" src="https://github.com/user-attachments/assets/98385d0e-6ab4-4974-a829-e05273bd8f4c" /> ]
-03-contact-desktop [ <img width="1000" height="764" alt="03-contact-desktop" src="https://github.com/user-attachments/assets/34093506-bff9-4518-b1c2-1ea831b85c7f" /> ]
+01-homepage-  
+02-services-desktop  <img width="1000" height="764" alt="02-services-desktop" src="https://github.com/user-attachments/assets/98385d0e-6ab4-4974-a829-e05273bd8f4c" /> 
+03-contact-desktop  <img width="1000" height="764" alt="03-contact-desktop" src="https://github.com/user-attachments/assets/34093506-bff9-4518-b1c2-1ea831b85c7f" /> 
+
 
 
 
