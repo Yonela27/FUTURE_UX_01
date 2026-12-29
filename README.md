@@ -32,3 +32,8 @@ This is a fictional portfolio concept, not a verified operating salon. The locat
 01-homepage-desktop <img width="1440" height="3260" alt="Home" src="https://github.com/user-attachments/assets/7f8f2e4f-128f-42b5-a2d2-2c5ae5c51e71" />
 02-services-desktop <img width="1440" height="1150" alt="Services" src="https://github.com/user-attachments/assets/685fef04-8a12-4fb9-96dc-a536b189da7a" />
 03-contact-desktop <img width="1440" height="1120" alt="Contact" src="https://github.com/user-attachments/assets/87413f91-ec2a-40a9-80e7-3835b5f19d3a" />
+04-homepage-mobile <img width="390" height="4340" alt="Home (mobile)" src="https://github.com/user-attachments/assets/a1109eca-e6d9-480d-96dd-65129ca5e19d" />
+05-services-mobile <img width="390" height="1400" alt="Services (mobile)" src="https://github.com/user-attachments/assets/5101db5a-7ce2-4006-bfac-d0e02e954787" />
+06-contact-mobile <img width="390" height="960" alt="Enquiry (mobile)" src="https://github.com/user-attachments/assets/4f8924d6-7dd3-4f92-be6a-ad42fd88f1ae" />
+
+
