@@ -1,0 +1,69 @@
+{
+  "brand": "Book Your Glow",
+  "colors": {
+    "cream": "#F8F4EF",
+    "paper": "#FFFDF9",
+    "espresso": "#2C211D",
+    "muted": "#756962",
+    "dustyRose": "#D9A6A0",
+    "roseAccent": "#A96562",
+    "rosePale": "#F2E4E0",
+    "sand": "#E8D9C6",
+    "gold": "#A77B48",
+    "line": "#E8DED5",
+    "sage": "#DCE3D6"
+  },
+  "typography": {
+    "display": {
+      "family": "Playfair Display",
+      "weights": [
+        500,
+        600,
+        700
+      ]
+    },
+    "body": {
+      "family": "DM Sans",
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ]
+    },
+    "scalePx": {
+      "displayXL": 78,
+      "displayL": 53,
+      "heading": 33,
+      "subheading": 24,
+      "body": 16,
+      "small": 11,
+      "micro": 8
+    }
+  },
+  "spacingPx": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40,
+    48,
+    64,
+    80,
+    96
+  ],
+  "radiusPx": {
+    "small": 8,
+    "medium": 12,
+    "large": 22,
+    "pill": 999
+  },
+  "layout": {
+    "desktopFrame": "1440 \u00d7 1100",
+    "mobileFrame": "390 \u00d7 844 (contact form handoff: 390 \u00d7 1000)",
+    "contentMaxWidth": "1160px"
+  }
+}

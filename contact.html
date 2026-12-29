@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request an appointment with Book Your Glow in Durban. Tell us which service you are interested in and your preferred date and time.">
+  <meta name="theme-color" content="#f8f4ef">
+  <title>Contact & Enquiries | Book Your Glow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="Book Your Glow home"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 0 13.5 8.5 22 11 13.5 13.5 11 22 8.5 13.5 0 11 8.5 8.5Z" fill="currentColor"/></svg></span><span class="brand-name">book your <b>glow</b><small>DURBAN • BEAUTY STUDIO</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button><nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="contact.html" aria-current="page">Contact</a><a class="button button-small" href="#enquiry">Book an appointment <span aria-hidden="true">></span></a></nav></div></header>
+  <main id="main">
+    <section class="page-hero contact-hero container"><p class="eyebrow"><span class="eyebrow-dot"></span> Let’s make a little time for you</p><h1>Your next glow <em>starts here.</em></h1><p>Share what you’re looking for and when you’d like to visit. We’ll use your details to follow up and confirm availability.</p></section>
+    <section class="container contact-layout" id="enquiry">
+      <aside class="contact-aside"><p class="eyebrow">A note before you book</p><h2>We’re here to make it <em>easy.</em></h2><p>Choose a service, tell us what timing works for you and add any details that will help us prepare for your visit.</p>
+        <div class="contact-detail"><span class="detail-icon">L</span><div><b>Location</b><span>Durban, KwaZulu-Natal</span><small>Exact studio details to be confirmed.</small></div></div>
+        <div class="contact-detail"><span class="detail-icon">@</span><div><b>Appointment enquiries</b><span>Use the form to send your request.</span><small>Contact details can be added when the business is live.</small></div></div>
+        <div class="contact-detail"><span class="detail-icon">T</span><div><b>Availability</b><span>Appointments are confirmed individually.</span><small>Your preferred time is a request, not a confirmed booking.</small></div></div>
+        <div class="aside-note"><span>01</span><p><b>Good to know</b><br>Submitting this form does not reserve a slot. We’ll confirm the appointment details with you.</p></div>
+      </aside>
+      <div class="form-card"><div class="form-heading"><span class="form-step">APPOINTMENT ENQUIRY</span><h2>Tell us a little <em>about you.</em></h2><p>Fields marked with * are required.</p></div>
+        <form id="enquiry-form" novalidate>
+          <div class="form-grid">
+            <div class="form-field"><label for="full-name">Full name *</label><input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Your name" required minlength="2" aria-describedby="name-error"><small class="field-error" id="name-error" aria-live="polite"></small></div>
+            <div class="form-field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error"><small class="field-error" id="email-error" aria-live="polite"></small></div>
+            <div class="form-field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. 071 234 5678"><small class="field-hint">Optional — include a number if you prefer a call or WhatsApp follow-up.</small></div>
+            <div class="form-field"><label for="service">Service you’re interested in *</label><select id="service" name="service" required aria-describedby="service-error"><option value="">Choose a service</option><option>Knotless braids</option><option>Silk press</option><option>Deep conditioning</option><option>Wash & blow-dry</option><option>Natural styling</option><option>Trim & shape</option><option>Not sure yet</option></select><small class="field-error" id="service-error" aria-live="polite"></small></div>
+            <div class="form-field"><label for="preferred-date">Preferred date *</label><input id="preferred-date" name="preferredDate" type="date" required aria-describedby="date-error"><small class="field-error" id="date-error" aria-live="polite"></small></div>
+            <div class="form-field"><label for="preferred-time">Preferred time</label><select id="preferred-time" name="preferredTime"><option value="">Any time</option><option>Morning (09:00–12:00)</option><option>Afternoon (12:00–15:00)</option><option>Late afternoon (15:00–17:00)</option></select></div>
+            <div class="form-field form-field-full"><label for="message">Anything we should know?</label><textarea id="message" name="message" rows="4" placeholder="Share your preferred style, hair length or any questions..."></textarea></div>
+          </div>
+          <label class="consent-check"><input type="checkbox" id="consent" required aria-describedby="consent-error"><span>I agree that Book Your Glow may use these details to respond to my enquiry. *</span></label>
+          <small class="field-error" id="consent-error" aria-live="polite"></small>
+          <button class="button form-submit" type="submit">Send appointment enquiry <span aria-hidden="true">></span></button>
+          <p class="form-privacy">Your details are for this enquiry only. This prototype does not transmit or store form submissions.</p>
+          <div class="form-success" id="form-success" role="status" aria-live="polite" hidden><b>Thank you — your enquiry is ready.</b><span>This is a working front-end demo. No message has been sent; connect a form service or backend to receive enquiries.</span></div>
+        </form>
+      </div>
+    </section>
+    <section class="contact-bottom container"><div><span class="eyebrow">Need inspiration?</span><h2>Explore the services <em>first.</em></h2></div><a class="text-link" href="services.html">See the service menu <span>></span></a></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><div><a class="brand brand-footer" href="index.html"><span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 0 13.5 8.5 22 11 13.5 13.5 11 22 8.5 13.5 0 11 8.5 8.5Z" fill="currentColor"/></svg></span><span class="brand-name">book your <b>glow</b><small>DURBAN • BEAUTY STUDIO</small></span></a><p class="footer-tagline">Your glow, on your time.</p></div><div class="footer-links"><div><b>Explore</b><a href="index.html">Home</a><a href="services.html">Services</a><a href="contact.html">Contact</a></div><div><b>Find us</b><span>Durban, KwaZulu-Natal</span><a href="#enquiry">Appointment enquiries</a></div></div></div><div class="container footer-bottom"><span>© <span data-year></span> Book Your Glow. Portfolio concept.</span><span>Made with care in Durban <b><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M11 0 13.5 8.5 22 11 13.5 13.5 11 22 8.5 13.5 0 11 8.5 8.5Z" fill="currentColor"/></svg></b></span></div></footer>
+</body></html>
